@@ -1,8 +1,12 @@
 # Homebrew tap
 
 ```sh
-brew install marcosalvestjr/tap/dbguardian
+brew tap marcosalvestjr/tap
+brew trust --formula marcosalvestjr/tap/dbguardian
+brew install dbguardian
 ```
+
+Homebrew does not load formulae from a third-party tap until you trust them.
 
 | Formula      | Description                                                                 |
 | ------------ | --------------------------------------------------------------------------- |
